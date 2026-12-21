@@ -1,5 +1,5 @@
-<div align="center">
-  <img src="assets/cicada-banner.png" alt="Nobody — backend, full-stack and applied ML" width="100%">
+﻿<div align="center">
+  <img src="assets/cicada-banner-3301.png" alt="Nobody — backend, full-stack and applied ML" width="100%">
   <br><br>
   <a href="https://nobody-fullstack.codeberg.page/">Portfolio</a> ·
   <a href="https://codeberg.org/nobody-fullstack">Codeberg</a> ·
@@ -85,3 +85,4 @@ and office roles in code review, backend-heavy engineering, full-stack work or
 applied ML.
 
 <div align="center"><sub>EX NIHILO · NOSCE TE IPSUM · 3301</sub></div>
+
