@@ -20,6 +20,20 @@ Open to **code review / backend / full-stack / applied ML** roles.
 **Portfolio note:** these repositories are curated snapshots prepared for review.
 Some are recent lab work; the original private history is not included.
 
+### Cipher
+
+All values below are derived from **NOBODY** — the key is `CICADA` where a key is needed:
+
+| Encoding / checksum | Value |
+|---|---|
+| ROT13 | `ABOBQL` |
+| Hex | `4E 4F 42 4F 44 59` |
+| Base64 | `Tk9CT0RZ` |
+| Vigenère, key `CICADA` | `PWDOGY` |
+| SHA-256 | `A68062F152DCF94A55741625EC5B289BDB87AFF6E5C8F2E2652DE45120CF0499` |
+
+`3301` is a signature, not a date or an abbreviation.
+
 ### Selected work — six systems
 
 | № | System | What it is | Stack |
