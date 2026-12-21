@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-label="Nobody — backend, full-stack and applied ML">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="0.55" stop-color="#0d1b2f"/>
+      <stop offset="1" stop-color="#132a44"/>
+    </linearGradient>
+    <linearGradient id="n" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.16" cy="0.12" r="0.75">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.9" cy="0.9" r="0.6">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7dd3fc" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="420" rx="28" fill="url(#glow)"/>
+  <rect width="1600" height="420" rx="28" fill="url(#glow2)"/>
+  <rect width="1600" height="420" rx="28" fill="url(#grid)"/>
+  <rect x="12" y="12" width="1576" height="396" rx="22" fill="none" stroke="#60a5fa" stroke-opacity="0.28" stroke-width="2"/>
+
+  <!-- orbit -->
+  <circle cx="1330" cy="210" r="170" fill="none" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="3"/>
+  <path d="M1182 108 A170 170 0 0 1 1480 112" fill="none" stroke="#2dd4bf" stroke-opacity="0.75" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- N mark -->
+  <g transform="translate(1212 84) scale(0.62)">
+    <polygon points="0,0 66,0 66,390 0,390" fill="url(#n)"/>
+    <polygon points="212,0 278,0 278,390 212,390" fill="url(#n)"/>
+    <polygon points="0,0 66,0 278,390 212,390" fill="url(#n)"/>
+    <rect x="286" y="350" width="46" height="40" rx="8" fill="#2dd4bf"/>
+  </g>
+
+  <!-- copy -->
+  <text x="84" y="166" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-2">Nobody</text>
+  <text x="88" y="222" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="0.5">Backend · Full-stack · Applied ML</text>
+  <text x="88" y="276" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="21">Six review-ready systems · own handwriting model · code review</text>
+
+  <!-- small chips -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">
+    <rect x="88" y="318" width="146" height="36" rx="18" fill="#0f766e" fill-opacity="0.55" stroke="#2dd4bf" stroke-opacity="0.55"/>
+    <text x="161" y="342" text-anchor="middle" fill="#ccfbf1">Python · FastAPI</text>
+    <rect x="248" y="318" width="132" height="36" rx="18" fill="#1e3a8a" fill-opacity="0.55" stroke="#60a5fa" stroke-opacity="0.55"/>
+    <text x="314" y="342" text-anchor="middle" fill="#dbeafe">TensorFlow · CV</text>
+    <rect x="394" y="318" width="130" height="36" rx="18" fill="#1e3a8a" fill-opacity="0.55" stroke="#60a5fa" stroke-opacity="0.55"/>
+    <text x="459" y="342" text-anchor="middle" fill="#dbeafe">React · TS</text>
+  </g>
+</svg>

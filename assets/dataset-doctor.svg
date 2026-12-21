@@ -1,0 +1,28 @@
+﻿<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#131C31"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="50"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <circle cx="1020" cy="120" r="220" fill="#6366F1" fill-opacity="0.16" filter="url(#glow)"/>
+  <rect x="70" y="64" width="1060" height="572" rx="24" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="112" cy="104" r="7" fill="#F87171"/>
+  <circle cx="138" cy="104" r="7" fill="#FBBF24"/>
+  <circle cx="164" cy="104" r="7" fill="#34D399"/>
+  <text x="100" y="168" fill="#94A3B8" font-family="Consolas, monospace" font-size="22">$ dataset-doctor audit --data-dir dataset</text>
+  <text x="100" y="216" fill="#22D3EE" font-family="Consolas, monospace" font-size="22">scanning ... 186152/186152</text>
+  <text x="100" y="264" fill="#F8FAFC" font-family="Consolas, monospace" font-size="22">corrupted ................. <tspan fill="#34D399">0</tspan></text>
+  <text x="100" y="312" fill="#F8FAFC" font-family="Consolas, monospace" font-size="22">exact duplicate groups .... <tspan fill="#FBBF24">60</tspan></text>
+  <text x="100" y="360" fill="#F8FAFC" font-family="Consolas, monospace" font-size="22">ignored classes ........... <tspan fill="#94A3B8">empty</tspan></text>
+  <text x="100" y="408" fill="#F8FAFC" font-family="Consolas, monospace" font-size="22">near duplicate groups ..... <tspan fill="#FBBF24">15,830</tspan></text>
+  <text x="100" y="456" fill="#F8FAFC" font-family="Consolas, monospace" font-size="22">class imbalance ........... <tspan fill="#FBBF24">1.31x</tspan></text>
+  <text x="100" y="504" fill="#F8FAFC" font-family="Consolas, monospace" font-size="22">split leakage ............. <tspan fill="#94A3B8">n/a</tspan></text>
+  <text x="100" y="560" fill="#6366F1" font-family="Consolas, monospace" font-size="22">report: examples/handwriting-audit.md</text>
+  <text x="100" y="616" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="18" letter-spacing="2">AUDIT BEFORE TRAINING</text>
+</svg>
+

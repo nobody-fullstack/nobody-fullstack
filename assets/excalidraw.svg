@@ -1,0 +1,24 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#131C31"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="50"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <circle cx="980" cy="520" r="220" fill="#22D3EE" fill-opacity="0.10" filter="url(#glow)"/>
+  <rect x="70" y="64" width="1060" height="572" rx="24" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="112" cy="104" r="7" fill="#F87171"/>
+  <circle cx="138" cy="104" r="7" fill="#FBBF24"/>
+  <circle cx="164" cy="104" r="7" fill="#34D399"/>
+  <text x="100" y="168" fill="#94A3B8" font-family="Consolas, monospace" font-size="20">packages/excalidraw/data/reconcile.ts</text>
+  <text x="100" y="232" fill="#F8FAFC" font-family="Consolas, monospace" font-size="22">shouldDiscardRemoteElement(local, remote)</text>
+  <text x="100" y="292" fill="#F87171" font-family="Consolas, monospace" font-size="22">- local.version &gt; remote.version</text>
+  <text x="100" y="340" fill="#34D399" font-family="Consolas, monospace" font-size="22">+ !(remote.isDeleted &amp;&amp; !local.isDeleted)</text>
+  <text x="100" y="404" fill="#94A3B8" font-family="Consolas, monospace" font-size="20">// a remote deletion wins over a stale alive copy</text>
+  <text x="100" y="468" fill="#22D3EE" font-family="Consolas, monospace" font-size="20">tombstone -&gt; reconcile -&gt; delete</text>
+  <text x="100" y="546" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="18" letter-spacing="2">COLLABORATION BUG · ROOT CAUSE + PATCH</text>
+</svg>
