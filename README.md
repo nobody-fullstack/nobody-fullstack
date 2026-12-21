@@ -47,6 +47,12 @@ Recent review work is visible in public Codeberg/GitHub activity. The review
 page describes the method; the fixes themselves stay in the repositories where
 they belong.
 
+### Open-source
+
+- **Merged:** [rypel/tool#1](https://codeberg.org/rypel/tool/pulls/1) — exit non-zero when `uv python pin` fails. Maintainer: *"the fix is fine and catches a valid scenario."*
+- **Open:** [gotmax23/pytest-cid#1](https://codeberg.org/gotmax23/pytest-cid/pulls/1) — preserve the `defaultdict` factory when normalizing CID values.
+- **Open:** [dmytrolev/pytest-golden#1](https://codeberg.org/dmytrolev/pytest-golden/pulls/1) — read and write golden files as UTF-8.
+
 ### Proof, not just claims
 
 The handwriting model is not only a screenshot. The weights, dataset, audit and
