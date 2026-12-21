@@ -52,6 +52,7 @@ they belong.
 - **Merged:** [rypel/tool#1](https://codeberg.org/rypel/tool/pulls/1) — exit non-zero when `uv python pin` fails. Maintainer: *"the fix is fine and catches a valid scenario."*
 - **Open:** [gotmax23/pytest-cid#1](https://codeberg.org/gotmax23/pytest-cid/pulls/1) — preserve the `defaultdict` factory when normalizing CID values.
 - **Open:** [dmytrolev/pytest-golden#1](https://codeberg.org/dmytrolev/pytest-golden/pulls/1) — read and write golden files as UTF-8.
+- **Open:** [epilys/sic#4](https://codeberg.org/epilys/sic/pulls/4) — let story authors deactivate their own story with a moderation-log entry (issue #1).
 
 ### Proof, not just claims
 
