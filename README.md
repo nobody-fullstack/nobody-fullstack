@@ -73,6 +73,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [chetanbasuray/shorol#231](https://github.com/chetanbasuray/shorol/pull/231) — keep flags set on a child builder (`unicodeProperty()` adds `u`) when composing groups, lookarounds, `or()` and `oneOf()` (fixes #200).
 - **Open:** [dmware-net/bunlet#32](https://github.com/dmware-net/bunlet/pull/32) — honor `filter.url` and path-segment boundaries in `session.cookies.get()` so `/api` no longer matches `/apiv2` (fixes #30).
 - **Open:** [toss/fixture-kit#31](https://github.com/toss/fixture-kit/pull/31) — resolve a symlinked or junctioned source directory before copying so `Fixture.fromDirectory()` copies its target instead of failing (fixes #30).
+- **Open:** [samlaycock/nookjs#402](https://github.com/samlaycock/nookjs/pull/402) — queue concurrent `next()`/`throw()`/`return()` requests on async generators in call order instead of rejecting with "Generator is already executing" (fixes #300).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
