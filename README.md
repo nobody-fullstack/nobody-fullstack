@@ -66,7 +66,6 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [shipth-is/cli#333](https://github.com/shipth-is/cli/pull/333) - generate valid Android package-name suggestions and re-ask until the entered name is valid (fixes #332).
 - **Open:** [shipth-is/cli#334](https://github.com/shipth-is/cli/pull/334) — accept the service account JSON key file directly and normalise API key ZIP imports to `privateKey.json` so the import does not hang (fixes #328).
 - **Open:** [dask/dask#12925](https://github.com/dask/dask/pull/12925) - stop integer overflow in grouped `var`/`std`/`cov`/`corr` on integer columns (fixes #12921).
-- **Open:** [mnot/pyproject-tmpl#45](https://github.com/mnot/pyproject-tmpl/pull/45) — keep `update-python-targets` from lowering the template's Python floor below 3.12 (fixes #44).
 - **Open:** [guessit-io/guessit#1095](https://github.com/guessit-io/guessit/pull/1095) - keep a `rules_builder` given to `GuessItApi.configure()` after a first call instead of falling back to the default builder (fixes #1029).
 - **Open:** [exmergo/dex#2061](https://github.com/exmergo/dex/pull/2061) - cancel a BigQuery query job and book its spend when a timeout, interrupt or dropped connection stops the wait, instead of recording the statement as free (fixes #2060).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
