@@ -58,6 +58,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [legalize-dev/legalize-pipeline#220](https://github.com/legalize-dev/legalize-pipeline/pull/220) — render Argentine InfoLEG tables via the shared renderer (newline folding, colspan/rowspan).
 - **Open:** [feder-observatory/stellarphot#812](https://github.com/feder-observatory/stellarphot/pull/812) — clip catalog queries by frame with a WCS, and require a frame shape instead of failing with TypeError (fixes #528).
 - **Open:** [chrisvel/tududi#2197](https://github.com/chrisvel/tududi/pull/2197) — ignore stale responses in global search so an older query cannot overwrite the latest results (fixes #2196).
+- **Closed by gate:** [PrefectHQ/fastmcp#7733](https://github.com/PrefectHQ/fastmcp/pull/7733) — cache dereferenced tool and template schemas so unchanged tools are not re-inlined on every `tools/list` (fixes #7732); closed by the repository's issue-assignment gate, not merged.
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
