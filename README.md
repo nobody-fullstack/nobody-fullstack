@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <img src="assets/cicada-banner-3301.png" alt="Nobody — backend, full-stack and applied ML" width="100%">
+  <img src="assets/bug-hunter-banner.png" alt="Nobody — bug hunter, backend, full-stack and applied ML" width="100%">
   <br><br>
   <a href="https://nobody-fullstack.codeberg.page/">Portfolio</a> ·
   <a href="https://codeberg.org/nobody-fullstack">Codeberg</a> ·
@@ -9,6 +9,8 @@
 </div>
 
 ### About
+
+<img align="right" width="150" src="assets/bug-hunter-avatar.gif" alt="Cicada detective inspecting a bug">
 
 I build **and review** backend, full-stack and applied-ML systems: APIs, data
 models, background workers, real-time features and the interfaces around them.
