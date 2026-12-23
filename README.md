@@ -68,6 +68,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [dask/dask#12925](https://github.com/dask/dask/pull/12925) - stop integer overflow in grouped `var`/`std`/`cov`/`corr` on integer columns (fixes #12921).
 - **Open:** [guessit-io/guessit#1095](https://github.com/guessit-io/guessit/pull/1095) - keep a `rules_builder` given to `GuessItApi.configure()` after a first call instead of falling back to the default builder (fixes #1029).
 - **Open:** [exmergo/dex#2061](https://github.com/exmergo/dex/pull/2061) - cancel a BigQuery query job and book its spend when a timeout, interrupt or dropped connection stops the wait, instead of recording the statement as free (fixes #2060).
+- **Open:** [FormidableLabs/groqd#406](https://github.com/FormidableLabs/groqd/pull/406) — keep a plain-projection branch's selected fields in `conditionalByType` when a sibling branch declares a validation parser (fixes #400).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
