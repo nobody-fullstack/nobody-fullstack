@@ -56,6 +56,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [dmytrolev/pytest-golden#1](https://codeberg.org/dmytrolev/pytest-golden/pulls/1) — read and write golden files as UTF-8.
 - **Open:** [epilys/sic#4](https://codeberg.org/epilys/sic/pulls/4) — let story authors deactivate their own story with a moderation-log entry (issue #1).
 - **Open:** [epilys/sic#5](https://codeberg.org/epilys/sic/pulls/5) — stamp `data-option-name` on tag parent options inside `<optgroup>`s so the wasm tag input initialises and updates the parents field when editing a tag (issue #3).
+- **Open:** [IT-Top-Software/ITtop-journal-api-doc#27](https://codeberg.org/IT-Top-Software/ITtop-journal-api-doc/pulls/27) — validate Bearer auth and GET/POST methods, normalise trailing slashes, echo Origin for proxied CORS and mark login mock fallbacks with status 203 and `x-mock-fallback` (fixes #23).
 - **Open:** [louisnw01/lightweight-charts-python#584](https://github.com/louisnw01/lightweight-charts-python/pull/584) — unit-aware datetime conversion for pandas 3 (fixes #582; same root cause as #576, #581 and #583).
 - **Open:** [legalize-dev/legalize-pipeline#219](https://github.com/legalize-dev/legalize-pipeline/pull/219) — classify Austrian laws from the current Norm header, not the first superseded header.
 - **Open:** [legalize-dev/legalize-pipeline#220](https://github.com/legalize-dev/legalize-pipeline/pull/220) — render Argentine InfoLEG tables via the shared renderer (newline folding, colspan/rowspan).
