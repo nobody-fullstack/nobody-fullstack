@@ -72,6 +72,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [betterlib/typescript-bridge#141](https://github.com/betterlib/typescript-bridge/pull/141) - normalize absolute file names with `.`/`..` segments so classic backends report the same paths as TypeScript 7.0/7.1 (fixes #38).
 - **Open:** [chetanbasuray/shorol#231](https://github.com/chetanbasuray/shorol/pull/231) — keep flags set on a child builder (`unicodeProperty()` adds `u`) when composing groups, lookarounds, `or()` and `oneOf()` (fixes #200).
 - **Open:** [dmware-net/bunlet#32](https://github.com/dmware-net/bunlet/pull/32) — honor `filter.url` and path-segment boundaries in `session.cookies.get()` so `/api` no longer matches `/apiv2` (fixes #30).
+- **Open:** [toss/fixture-kit#31](https://github.com/toss/fixture-kit/pull/31) — resolve a symlinked or junctioned source directory before copying so `Fixture.fromDirectory()` copies its target instead of failing (fixes #30).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
