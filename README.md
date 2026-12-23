@@ -61,6 +61,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [feder-observatory/stellarphot#812](https://github.com/feder-observatory/stellarphot/pull/812) — clip catalog queries by frame with a WCS, and require a frame shape instead of failing with TypeError (fixes #528).
 - **Open:** [chrisvel/tududi#2197](https://github.com/chrisvel/tududi/pull/2197) — ignore stale responses in global search so an older query cannot overwrite the latest results (fixes #2196).
 - **Open:** [shipth-is/cli#331](https://github.com/shipth-is/cli/pull/331) - keep `--gameId` from rewriting another game's `shipthis.json` or suggesting the local Godot project's package name / bundle ID (fixes #330).
+- **Open:** [shipth-is/cli#333](https://github.com/shipth-is/cli/pull/333) - generate valid Android package-name suggestions and re-ask until the entered name is valid (fixes #332).
 - **Open:** [dask/dask#12925](https://github.com/dask/dask/pull/12925) - stop integer overflow in grouped `var`/`std`/`cov`/`corr` on integer columns (fixes #12921).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
