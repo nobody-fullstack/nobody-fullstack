@@ -86,6 +86,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [cyberphone/CBOR.js#5](https://github.com/cyberphone/CBOR.js/pull/5) — add internal fallbacks for the `Uint8Array` hex/base64 helpers so byte formatting, diagnostic notation and error messages stop throwing `TypeError` on Node.js without them (fixes #4).
 - **Open:** [enscribejs/enscribe#955](https://github.com/enscribejs/enscribe/pull/956) — keep a Quarto project's root `_metadata.yml` to documents in the project folder, so subfolder documents no longer import metadata Quarto would not give them (fixes #955).
 - **Open:** [btrdotgroup/medplum-patient-portal#201](https://github.com/btrdotgroup/medplum-patient-portal/pull/201) — show the general message instead of Medplum's raw failure text when an answer is not a FHIR `OperationOutcome`, keeping Medplum's own refusals (fixes #200).
+- **Open:** [AhmedNAgy25/analysor#74](https://github.com/AhmedNAgy25/analysor/pull/74) - detect and redact GitHub App, user and refresh tokens (`ghs_`, `ghu_`, `ghr_`) in the secret scan, and redact a token value under an ordinary query-parameter name instead of leaving it in `queryString` and the URL (fixes #50).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
