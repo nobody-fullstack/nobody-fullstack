@@ -82,6 +82,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [xianyu-sheng/SmartBench#85](https://github.com/xianyu-sheng/SmartBench/pull/85) — accept branch-exclusive cleanup registrations that jointly cover every path to a use in the resource lifecycle analyzer (fixes #80).
 - **Open:** [tokibito/django-tasks-cloud-tasks#59](https://github.com/tokibito/django-tasks-cloud-tasks/pull/59) — make `verify_cloud_tasks_oidc()` use the task backend's OIDC audience and fail closed when no audience is configured (fixes #50).
 - **Open:** [wok/wok#13](https://codeberg.org/wok/wok/pulls/13) — skip uninitialized and broken nested submodules in `Repo.open()` and stop `wok update` from detaching already-initialized submodules (fixes #12).
+- **Open:** [VirInvictus/bindery-cli#268](https://github.com/VirInvictus/bindery-cli/pull/268) — keep the atomic-replace temp name within NAME_MAX for long EPUB filenames: a 244-byte book name plus `.bindery.tmp` exceeded 255 bytes and failed with Errno 36, so long-named books now use a short hashed `.bindery-<digest>.tmp` in the same directory (fixes #266).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
