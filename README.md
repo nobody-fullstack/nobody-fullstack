@@ -52,6 +52,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 ### Open-source
 
 - **Merged:** [rypel/tool#1](https://codeberg.org/rypel/tool/pulls/1) — exit non-zero when `uv python pin` fails. Maintainer: *"the fix is fine and catches a valid scenario."*
+- **Merged:** [xianyu-sheng/SmartBench#85](https://github.com/xianyu-sheng/SmartBench/pull/85) — accept branch-exclusive cleanup registrations that jointly cover every path to a use in the resource lifecycle analyzer (fixes #80; merged as `46b8cab` on 2026-12-24).
 - **Open:** [gotmax23/pytest-cid#1](https://codeberg.org/gotmax23/pytest-cid/pulls/1) — preserve the `defaultdict` factory when normalizing CID values.
 - **Open:** [dmytrolev/pytest-golden#1](https://codeberg.org/dmytrolev/pytest-golden/pulls/1) — read and write golden files as UTF-8.
 - **Open:** [epilys/sic#4](https://codeberg.org/epilys/sic/pulls/4) — let story authors deactivate their own story with a moderation-log entry (issue #1).
@@ -79,7 +80,6 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [TC6IDM/Multi-MP3#267](https://github.com/TC6IDM/Multi-MP3/pull/267) — write job history through a temp file and atomic replace under a write lock, keep corrupt files as `jobs.json.bad`, cap history at 200 jobs and load it once at startup (fixes #150).
 - **Open:** [awslabs/stickler#853](https://github.com/awslabs/stickler/pull/853) — record rows that fail to parse or validate in `evaluate_dataframe()` as document failures like `update()`, instead of dropping them silently from metrics (fixes #851).
 - **Open:** [dash0hq/opentelemetry-python-distribution#251](https://github.com/dash0hq/opentelemetry-python-distribution/pull/251) — accept legacy dotted environment marker variable names (`os.name`, `sys.platform`, …) in the vendored requirement marker parser, mapping them to the modern underscore names like `packaging` (fixes #200).
-- **Open:** [xianyu-sheng/SmartBench#85](https://github.com/xianyu-sheng/SmartBench/pull/85) — accept branch-exclusive cleanup registrations that jointly cover every path to a use in the resource lifecycle analyzer (fixes #80).
 - **Open:** [tokibito/django-tasks-cloud-tasks#59](https://github.com/tokibito/django-tasks-cloud-tasks/pull/59) — make `verify_cloud_tasks_oidc()` use the task backend's OIDC audience and fail closed when no audience is configured (fixes #50).
 - **Open:** [wok/wok#13](https://codeberg.org/wok/wok/pulls/13) — skip uninitialized and broken nested submodules in `Repo.open()` and stop `wok update` from detaching already-initialized submodules (fixes #12).
 - **Open:** [VirInvictus/bindery-cli#268](https://github.com/VirInvictus/bindery-cli/pull/268) — keep the atomic-replace temp name within NAME_MAX for long EPUB filenames: a 244-byte book name plus `.bindery.tmp` exceeded 255 bytes and failed with Errno 36, so long-named books now use a short hashed `.bindery-<digest>.tmp` in the same directory (fixes #266).
