@@ -74,6 +74,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [dmware-net/bunlet#32](https://github.com/dmware-net/bunlet/pull/32) — honor `filter.url` and path-segment boundaries in `session.cookies.get()` so `/api` no longer matches `/apiv2` (fixes #30).
 - **Open:** [toss/fixture-kit#31](https://github.com/toss/fixture-kit/pull/31) — resolve a symlinked or junctioned source directory before copying so `Fixture.fromDirectory()` copies its target instead of failing (fixes #30).
 - **Open:** [samlaycock/nookjs#402](https://github.com/samlaycock/nookjs/pull/402) — queue concurrent `next()`/`throw()`/`return()` requests on async generators in call order instead of rejecting with "Generator is already executing" (fixes #300).
+- **Open:** [gfazioli/mantine-clock#89](https://github.com/gfazioli/mantine-clock/pull/89) — read wall-clock `value`, sector and arc strings in the clock's `timezone` instead of the reader's zone (fixes #80).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
