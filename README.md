@@ -76,6 +76,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [samlaycock/nookjs#402](https://github.com/samlaycock/nookjs/pull/402) — queue concurrent `next()`/`throw()`/`return()` requests on async generators in call order instead of rejecting with "Generator is already executing" (fixes #300).
 - **Open:** [gfazioli/mantine-clock#89](https://github.com/gfazioli/mantine-clock/pull/89) — read wall-clock `value`, sector and arc strings in the clock's `timezone` instead of the reader's zone (fixes #80).
 - **Open:** [meridianlabs-ai/inspect_viz#121](https://github.com/meridianlabs-ai/inspect_viz/pull/121) — aggregate the highlight predicate on grouped/aggregated mark queries so a selection on a non-grouped column highlights the matching groups instead of failing with a GROUP BY error (fixes #80).
+- **Open:** [TC6IDM/Multi-MP3#267](https://github.com/TC6IDM/Multi-MP3/pull/267) — write job history through a temp file and atomic replace under a write lock, keep corrupt files as `jobs.json.bad`, cap history at 200 jobs and load it once at startup (fixes #150).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
