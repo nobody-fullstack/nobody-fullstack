@@ -6,8 +6,6 @@
   <a href="https://github.com/nobody-fullstack">GitHub</a>
   <br><br>
   <sub><code>01001110 01001111 01000010 01001111 01000100 01011001</code></sub>
-  <br><br>
-  <sub><b>English</b> · <a href="README.ru.md">Русский</a></sub>
 </div>
 
 ### About
@@ -24,31 +22,7 @@ Open to **code review / backend / full-stack / applied ML** roles.
 **Portfolio note:** these repositories are curated snapshots prepared for review.
 Some are recent lab work; the original private history is not included.
 
-### Field record
-
-<div align="center">
-  <img src="assets/profile-stats.svg" alt="Nobody — case file: 8 merged fixes, 29 open PRs, 39 public repositories, Python 92.4% of original code" width="100%">
-</div>
-
-### Projects
-
-<div align="center">
-  <a href="https://github.com/nobody-fullstack/handwriting-ai"><img src="https://img.shields.io/badge/Handwriting_AI-Python_%C2%B7_CNN_%C2%B7_ONNX-155e75?style=for-the-badge&amp;labelColor=0b1220" alt="Handwriting AI"></a>
-  <a href="https://github.com/nobody-fullstack/form-reader"><img src="https://img.shields.io/badge/Exam_Form_Reader-OpenCV_%C2%B7_FastAPI-0f766e?style=for-the-badge&amp;labelColor=0b1220" alt="Exam Form Reader"></a>
-  <a href="https://github.com/nobody-fullstack/dataset-doctor"><img src="https://img.shields.io/badge/Dataset_Doctor-data_audit-4338ca?style=for-the-badge&amp;labelColor=0b1220" alt="Dataset Doctor"></a>
-  <a href="https://github.com/nobody-fullstack/metod-pomoshnik-case-study"><img src="https://img.shields.io/badge/Methodical_Assistant-FastAPI_%C2%B7_React-92400e?style=for-the-badge&amp;labelColor=0b1220" alt="Methodical Assistant"></a>
-  <a href="https://github.com/nobody-fullstack/excalidraw-tombstone-case"><img src="https://img.shields.io/badge/Excalidraw_Tombstone-TypeScript_%C2%B7_CR-1d4ed8?style=for-the-badge&amp;labelColor=0b1220" alt="Excalidraw tombstone case"></a>
-  <a href="https://github.com/nobody-fullstack/ledger-service"><img src="https://img.shields.io/badge/Ledger_Service-FastAPI_%C2%B7_SQLite-0e7490?style=for-the-badge&amp;labelColor=0b1220" alt="Ledger Service"></a>
-  <a href="https://github.com/nobody-fullstack/opencode-goal-loop"><img src="https://img.shields.io/badge/opencode--goal--loop-OpenCode_skill-475569?style=for-the-badge&amp;labelColor=0b1220" alt="opencode-goal-loop"></a>
-</div>
-
 ### Cipher
-
-<div align="center">
-  <img src="assets/case-seal.png" alt="Case file seal — NOBODY, bug hunter, SHA-256 fingerprint" width="210">
-  <br>
-  <sub><code>CASE FILE № 3301 · SHA-256(NOBODY) A68062F1…20CF0499</code></sub>
-</div>
 
 All values below are derived from **NOBODY** — the key is `CICADA` where a key is needed:
 
