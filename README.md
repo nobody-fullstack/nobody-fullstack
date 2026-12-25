@@ -4,8 +4,6 @@
   <a href="https://nobody-fullstack.codeberg.page/">Portfolio</a> ·
   <a href="https://codeberg.org/nobody-fullstack">Codeberg</a> ·
   <a href="https://github.com/nobody-fullstack">GitHub</a>
-  <br><br>
-  <sub><code>01001110 01001111 01000010 01001111 01000100 01011001</code></sub>
 </div>
 
 ### About
