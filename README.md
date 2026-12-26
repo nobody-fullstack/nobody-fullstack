@@ -71,6 +71,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [btrdotgroup/medplum-patient-portal#201](https://github.com/btrdotgroup/medplum-patient-portal/pull/201) — show the general message instead of Medplum's raw failure text when an answer is not a FHIR `OperationOutcome`, keeping Medplum's own refusals (fixes #200).
 - **Open:** [AhmedNAgy25/analysor#74](https://github.com/AhmedNAgy25/analysor/pull/74) - detect and redact GitHub App, user and refresh tokens (`ghs_`, `ghu_`, `ghr_`) in the secret scan, and redact a token value under an ordinary query-parameter name instead of leaving it in `queryString` and the URL (fixes #50).
 - **Open:** [ML-KULeuven/deeplog#20](https://github.com/ML-KULeuven/deeplog/pull/20) — parenthesise a compound operand of a unary operator in the formula text printer so `not (a_boolean or b_boolean)` round-trips instead of parsing as `(not a_boolean) or b_boolean` (fixes #10).
+- **Open:** [software-mansion/tsover#79](https://github.com/software-mansion/tsover/pull/79) — load `lib.tsover.d.ts` after the default and explicit `lib` branches rejoin so `TsoverEnabled` stays true without an explicit `lib` option (fixes #50).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
