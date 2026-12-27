@@ -86,6 +86,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [gfazioli/mantine-text-animate#68](https://github.com/gfazioli/mantine-text-animate/pull/68) — cancel the RotatingText enter/exit animation under `prefers-reduced-motion: reduce`: the reduced-motion rule now matches the specificity of the animation rules it overrides and uses `animation: none !important` (fixes #61).
 - **Open:** [ML-KULeuven/deeplog#26](https://github.com/ML-KULeuven/deeplog/pull/26) — split `to_dict` entries with one `unbind`: backward through an `N`-symbol output is now linear in `N` instead of building one selection node per symbol (fixes #17).
 - **Open:** [ML-KULeuven/deeplog#27](https://github.com/ML-KULeuven/deeplog/pull/27) — return an empty module from `to_module({})` instead of letting Klay crash the interpreter with a segmentation fault (fixes #8).
+- **Open:** [tokibito/django-tasks-cloud-tasks#63](https://github.com/tokibito/django-tasks-cloud-tasks/pull/63) — reuse one HTTP session and cache Google's signing certificates for the `max-age` of their `Cache-Control` header instead of downloading them on every OIDC verification (fixes #49).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
