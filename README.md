@@ -91,6 +91,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [gfazioli/mantine-text-animate#64](https://github.com/gfazioli/mantine-text-animate/pull/69) — keep the leaving `RotatingText` word in the same CSS grid cell as the entering one, so a long word is not clipped to the next word's width while it animates out (fixes #64).
 - **Open:** [gfazioli/mantine-text-animate#63](https://github.com/gfazioli/mantine-text-animate/pull/70) - keep the characters of a word in one nowrap inline-block when `TextAnimate` splits text with `by="character"`, so lines break between words instead of inside a word (fixes #63).
 - **Open:** [tokibito/django-tasks-cloud-tasks#51](https://github.com/tokibito/django-tasks-cloud-tasks/pull/65) — log the cause, task id, path and Cloud Tasks headers on the execute endpoint's invalid-JSON, auth-failure and executor-error paths, keeping argument values out (fixes #51).
+- **Open:** [tokibito/django-tasks-cloud-tasks#13](https://github.com/tokibito/django-tasks-cloud-tasks/pull/66) — name each Cloud Task after its task id and log the enqueued task with the id, path, queue and Cloud Tasks name (fixes #13).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
