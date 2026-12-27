@@ -89,6 +89,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [tokibito/django-tasks-cloud-tasks#63](https://github.com/tokibito/django-tasks-cloud-tasks/pull/63) — reuse one HTTP session and cache Google's signing certificates for the `max-age` of their `Cache-Control` header instead of downloading them on every OIDC verification (fixes #49).
 - **Open:** [tokibito/django-tasks-cloud-tasks#64](https://github.com/tokibito/django-tasks-cloud-tasks/pull/64) — raise the build requirement to `setuptools>=77`, the first release that reads the PEP 639 `license` and `license-files` metadata in `pyproject.toml`, instead of declaring `setuptools>=61.0` (fixes #56).
 - **Open:** [gfazioli/mantine-text-animate#64](https://github.com/gfazioli/mantine-text-animate/pull/69) — keep the leaving `RotatingText` word in the same CSS grid cell as the entering one, so a long word is not clipped to the next word's width while it animates out (fixes #64).
+- **Open:** [gfazioli/mantine-text-animate#63](https://github.com/gfazioli/mantine-text-animate/pull/70) - keep the characters of a word in one nowrap inline-block when `TextAnimate` splits text with `by="character"`, so lines break between words instead of inside a word (fixes #63).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
