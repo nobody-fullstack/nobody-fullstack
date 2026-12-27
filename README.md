@@ -84,6 +84,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [ML-KULeuven/deeplog#25](https://github.com/ML-KULeuven/deeplog/pull/25) - give two ground disjunctions over one predicate their own binders: `d(1); d(2).` and `d(3); d(4).` no longer collide in compilation, and their choices stay independent (fixes #9).
 - **Open:** [tokibito/django-tasks-cloud-tasks#62](https://github.com/tokibito/django-tasks-cloud-tasks/pull/62) — answer a failed OIDC verification with a fixed `401` reason and an unexpected executor error with a fixed `500` message instead of the verifier's text or `str(e)`; the full verifier message and issuer stay in the log (fixes #52).
 - **Open:** [gfazioli/mantine-text-animate#68](https://github.com/gfazioli/mantine-text-animate/pull/68) — cancel the RotatingText enter/exit animation under `prefers-reduced-motion: reduce`: the reduced-motion rule now matches the specificity of the animation rules it overrides and uses `animation: none !important` (fixes #61).
+- **Open:** [ML-KULeuven/deeplog#26](https://github.com/ML-KULeuven/deeplog/pull/26) — split `to_dict` entries with one `unbind`: backward through an `N`-symbol output is now linear in `N` instead of building one selection node per symbol (fixes #17).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
