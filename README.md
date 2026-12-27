@@ -75,6 +75,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [ML-KULeuven/deeplog#22](https://github.com/ML-KULeuven/deeplog/pull/22) — reject a repeated value in a symbolic domain, so `Domain.of(["a", "a"])` raises `ValueError` instead of making `forall(X): =(X,a)_boolean` false (fixes #15).
 - **Open:** [gfazioli/mantine-text-animate#66](https://github.com/gfazioli/mantine-text-animate/pull/66) — show the final `NumberTicker` value at once under `prefers-reduced-motion`, including when `animate` turns true after mount or `value` changes (fixes #60).
 - **Open:** [tokibito/django-tasks-cloud-tasks#60](https://github.com/tokibito/django-tasks-cloud-tasks/pull/60) — send `task_started` and `task_finished` with the class of the backend named in the payload instead of always `CloudTasksBackend`, so receivers connected with `sender=MyBackend` get them too (fixes #54).
+- **Open:** [nrjdalal/smart-registry#31](https://github.com/nrjdalal/smart-registry/pull/31) — cut only the folder `@/` points at from a path, so a folder's own alias in `tsconfig.json` no longer strips targets and imports or breaks `registryDependencies` files (fixes #25).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
