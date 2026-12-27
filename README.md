@@ -92,6 +92,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [gfazioli/mantine-text-animate#63](https://github.com/gfazioli/mantine-text-animate/pull/70) - keep the characters of a word in one nowrap inline-block when `TextAnimate` splits text with `by="character"`, so lines break between words instead of inside a word (fixes #63).
 - **Open:** [tokibito/django-tasks-cloud-tasks#51](https://github.com/tokibito/django-tasks-cloud-tasks/pull/65) — log the cause, task id, path and Cloud Tasks headers on the execute endpoint's invalid-JSON, auth-failure and executor-error paths, keeping argument values out (fixes #51).
 - **Open:** [tokibito/django-tasks-cloud-tasks#13](https://github.com/tokibito/django-tasks-cloud-tasks/pull/66) — name each Cloud Task after its task id and log the enqueued task with the id, path, queue and Cloud Tasks name (fixes #13).
+- **Open:** [tokibito/django-tasks-cloud-tasks#48](https://github.com/tokibito/django-tasks-cloud-tasks/pull/67) — require the OIDC token to be issued to the expected service account with a verified email, refusing any other Google-signed token for the audience (fixes #48).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
