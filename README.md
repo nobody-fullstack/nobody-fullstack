@@ -87,6 +87,7 @@ Additional experiments are kept private; the six above are the review-ready set.
 - **Open:** [ML-KULeuven/deeplog#26](https://github.com/ML-KULeuven/deeplog/pull/26) — split `to_dict` entries with one `unbind`: backward through an `N`-symbol output is now linear in `N` instead of building one selection node per symbol (fixes #17).
 - **Open:** [ML-KULeuven/deeplog#27](https://github.com/ML-KULeuven/deeplog/pull/27) — return an empty module from `to_module({})` instead of letting Klay crash the interpreter with a segmentation fault (fixes #8).
 - **Open:** [tokibito/django-tasks-cloud-tasks#63](https://github.com/tokibito/django-tasks-cloud-tasks/pull/63) — reuse one HTTP session and cache Google's signing certificates for the `max-age` of their `Cache-Control` header instead of downloading them on every OIDC verification (fixes #49).
+- **Open:** [tokibito/django-tasks-cloud-tasks#64](https://github.com/tokibito/django-tasks-cloud-tasks/pull/64) — raise the build requirement to `setuptools>=77`, the first release that reads the PEP 639 `license` and `license-files` metadata in `pyproject.toml`, instead of declaring `setuptools>=61.0` (fixes #56).
 - **Tool:** [opencode-goal-loop](https://github.com/nobody-fullstack/opencode-goal-loop) — durable, bounded autonomous goal-loop skill/runner for OpenCode; community project per [anomalyco/opencode#75457](https://github.com/anomalyco/opencode/issues/75457).
 
 ### Proof, not just claims
